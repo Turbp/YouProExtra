@@ -16,13 +16,13 @@ on:
 
       bundle_id:
         description: "Bundle ID (Optional)"
-        default: "com.google.ios.youtube"
+        default: "com.turbp.tube"
         required: true
         type: string
 
       opensafari:
         description: "Integrate Open in YouTube (Safari Extension)"
-        default: true
+        default: false
         required: false
         type: boolean
 
@@ -34,7 +34,7 @@ on:
 
       ytlowcontrastmode:
         description: "Integrate YTLowContrastMode(iOS 15+)"
-        default: true
+        default: false
         required: false
         type: boolean
 
@@ -58,19 +58,19 @@ on:
 
       ytabconfig:
         description: "Integrate YTABConfig"
-        default: true
+        default: false
         required: false
         type: boolean
 
       youquality:
         description: "Integrate YouQuality"
-        default: true
+        default: false
         required: false
         type: boolean
 
       youchoose:
         description: "Integrate YouChooseQuality"
-        default: true
+        default: false
         required: false
         type: boolean
 
@@ -82,7 +82,7 @@ on:
 
       yougetcaption:
         description: "Integrate YouGetCaption"
-        default: true
+        default: false
         required: false
         type: boolean
 
